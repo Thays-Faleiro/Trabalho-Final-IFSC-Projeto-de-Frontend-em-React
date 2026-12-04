@@ -1,16 +1,32 @@
-# React + Vite
+# 📚 Central do Concurseiro
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicação web desenvolvida em **React** para auxiliar estudantes na organização, produtividade e revisão ativa de conteúdos para concursos públicos.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Funcionalidades
 
-## React Compiler
+- **🎯 Foco na Aprovação:** Exibição dinâmica de frases motivacionais voltadas à rotina de estudos.
+- **⏱️ Cronômetro Pomodoro:** Temporizador integrado com alternância entre ciclos de **Foco (25 min)** e **Pausa (5 min)**, incluindo controles de iniciar, pausar e zerar.
+- **📊 Acompanhamento de Progresso:** Contador automático de tópicos concluídos em relação ao total cadastrado.
+- **📝 Gestão de Matérias e Resumos:** Adição, conclusão e remoção de tópicos do edital, com área dedicada para anotações e macetes.
+- **🧠 Baralho de Flashcards Interativo:** Criação de múltiplas perguntas e respostas por matéria, com sistema de navegação entre cartas e ocultação/revelação da resposta para revisão ativa.
+- **💾 Persistência Local:** Salvamento automático de todas as matérias, resumos e flashcards no navegador via `localStorage`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the Oxlint configuration
+## 🛠️ Tecnologias Utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **React** (Hooks: `useState`, `useEffect`)
+- **Vite**
+- **JavaScript (ES6+)**
+- **CSS3**
+- **LocalStorage API**
+
+---
+
+## 🚀 Como executar o projeto localmente
+
+1. **Clone este repositório:**
+   ```bash
+   git clone [https://github.com/Thays-Faleiro/vitejs-vite-eyqkrfup.git](https://github.com/Thays-Faleiro/vitejs-vite-eyqkrfup.git)
