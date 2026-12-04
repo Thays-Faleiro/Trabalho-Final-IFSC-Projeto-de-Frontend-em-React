@@ -8,7 +8,8 @@ Aplicação web desenvolvida em **React** como trabalho final do curso de **Prog
 
 ## 💡 Sobre o Projeto e Motivação
 
-Sou formada em **Administração**, estou estudando para concursos públicos e iniciei minha jornada na programação este ano, totalmente leiga e aprendendo cada comando todo dia, descobrindo que o "Olá mundo!" é muito mais dinâmico e divertido do que eu poderia imaginar. A **Central do Concurseiro** nasceu da vontade de unir a prática de desenvolvimento web com a minha própria rotina de estudos.
+Sou formada em **Administração**, estou estudando para concursos públicos e iniciei minha jornada na programação este ano, totalmente leiga e aprendendo cada comando todo dia, descobrindo que o "Olá mundo!" é muito mais dinâmico e divertido do que eu poderia imaginar. Um curso incrível que comecei no ano de 2026 foi o de PROGRAMAÇÃO FRONTEND COM A BIBLIOTECA REACT E JAVASCRIPT oferecido pelo **IFSC (Instituto Federal de Santa Catarina)** o desafio final deste projeto foi que o objetivo deste trabalho é desafiar os alunos a aplicar os conhecimentos adquiridos ao longo do curso, desenvolvendo um projeto de frontend utilizando React e JavaScript. Este projeto servirá como uma oportunidade para cada aluno explorar sua criatividade e habilidades técnicas, enquanto cria uma aplicação prática e funcional.
+ A **Central do Concurseiro** nasceu assim, através deste projeto e também da vontade de unir a prática de desenvolvimento web com a minha própria rotina de estudos. 
 
 Aplicando conceitos de gestão de tempo, organização e produtividade no desenvolvimento de software, o sistema foi pensado para ajudar estudantes a estruturarem seus editais, manterem o foco e aplicarem técnicas de revisão ativa no dia a dia.
 
