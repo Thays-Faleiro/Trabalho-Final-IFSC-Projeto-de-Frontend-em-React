@@ -2,7 +2,7 @@
 
 Aplicação web desenvolvida em **React** como trabalho final de Front-End para o **IFSC**, criada para auxiliar estudantes na organização do edital, produtividade e revisão ativa de conteúdos para concursos públicos.
 
-🔗 **Acesse a aplicação online:** [Clique aqui para abrir a Central do Concurseiro](COLE_AQUI_O_SEU_LINK_DA_VERCEL)
+🔗 **Acesse a aplicação online:** (https://trabalho-final-ifsc-projeto-de-frontend-em-react-ln3trsmir.vercel.app)
 
 ---
 
