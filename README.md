@@ -8,7 +8,7 @@ Aplicação web desenvolvida em **React** como trabalho final do curso de **Prog
 
 ## 💡 Sobre o Projeto e Motivação
 
-Sou formada em **Administração**, estou estudando para concursos públicos e iniciei minha jornada na programação este ano. A **Central do Concurseiro** nasceu da vontade de unir a prática de desenvolvimento web com a minha própria rotina de estudos.
+Sou formada em **Administração**, estou estudando para concursos públicos e iniciei minha jornada na programação este ano, totalmente leiga e aprendendo cada comando todo dia, descobrindo que o "Olá mundo!" é muito mais dinâmico e divertido. A **Central do Concurseiro** nasceu da vontade de unir a prática de desenvolvimento web com a minha própria rotina de estudos.
 
 Aplicando conceitos de gestão de tempo, organização e produtividade no desenvolvimento de software, o sistema foi pensado para ajudar estudantes a estruturarem seus editais, manterem o foco e aplicarem técnicas de revisão ativa no dia a dia.
 
